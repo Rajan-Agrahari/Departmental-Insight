@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login — Dept of CS & Application</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="Login.css">
+</head>
+<body>
+
+    
+    <header class="header">
+        <div class="logo-left"></div>
+        <div class="header-text">
+            <h2>DEPARTMENT OF COMPUTER SCIENCE AND APPLICATION</h2>
+            <p>DR. HARI SINGH GOUR UNIVERSITY</p>
+        </div>
+        <div class="logo-right"></div>
+    </header>
+
+    
+    <nav class="navbar">
+        <ul class="nav-menu">
+            <li><a href="../Home/Home.html">Home</a></li>
+
+            <li class="dropdown">
+                <p class="remove-link">Academics <i class="fa fa-caret-down"></i></p>
+                <ul class="dropdown-menu">
+                    <li><a href="../Academics/Course_Offers/Course_Offers.html">Course Offers</a></li>
+                    <li><a href="../Academics/Syllabus/Syllabus.html">Syllabus</a></li>
+                    <li><a href="../Academics/Grading_Syllabus/Grading_System.html">Grading System</a></li>
+                    <li><a href="../Academics/Lab/Lab.html">Labs & Libraries</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <p class="remove-link">Admission <i class="fa fa-caret-down"></i></p>
+                <ul class="dropdown-menu">
+                    <li><a href="../Adimission/UnderGraduation/ug.html">Undergraduate</a></li>
+                    <li><a href="../Adimission/PostGraduation/pg.html">Postgraduate</a></li>
+                    <li><a href="../Adimission/PdD/PhD.html">PhD</a></li>
+                </ul>
+            </li>
+
+            <li class="dropdown">
+                <p class="remove-link">People <i class="fa fa-caret-down"></i></p>
+                <ul class="dropdown-menu">
+                    <li><a href="../People/faculty/faculty.html">Faculty</a></li>
+                    <li><a href="../People/staff/satff.html">Staff</a></li>
+                    <li><a href="../People/alumni/alumni.html">Alumni</a></li>
+                </ul>
+            </li>
+
+            <li><a href="../Research/Research.html">Research</a></li>
+            <li><a href="../Placement/Placement.html">Placement</a></li>
+            <li><a href="../Events/Events.html">Events</a></li>
+            <!-- <li><a href="../Join_Us/Join.html">Join Us</a></li> -->
+            <li><a href="../Contect/Contect.html">Contact Us</a></li>
+            <li><a href="../Login/Login.html" class="nav-login-btn active-page">
+                <i class="fa-solid fa-lock"></i> Admin Login
+            </a></li>
+        </ul>
+    </nav>
+
+    <!--Login Section-->
+    <section class="login-section">
+
+        <!--Left decorative panel-->
+        <div class="login-left">
+            <div class="login-left-content">
+                <div class="univ-logo"></div>
+                <h2>Admin Portal</h2>
+                <p>Department of Computer Science & Application</p>
+                <p class="univ-name">Dr. Hari Singh Gour University, Sagar</p>
+                <div class="divider"></div>
+                <p class="tagline"><i>असतो मा सद्गमय।</i></p>
+            </div>
+        </div>
+
+        <!--Right login form-->
+        <div class="login-right">
+            <div class="login-card">
+
+                <div class="login-icon">
+                    <i class="fa-solid fa-user-shield"></i>
+                </div>
+
+                <h2>Admin Login</h2>
+                <p class="login-subtitle">Enter your credentials to access the admin panel</p>
+
+                <div class="input-group">
+                    <label for="username"><i class="fa-solid fa-user"></i> Username</label>
+                    <input type="text" id="username" placeholder="Enter admin username" autocomplete="off">
+                </div>
+
+                <div class="input-group">
+                    <label for="password"><i class="fa-solid fa-lock"></i> Password</label>
+                    <div class="password-wrapper">
+                        <input type="password" id="password" placeholder="Enter password">
+                        <button class="toggle-pass" id="togglePass" type="button">
+                            <i class="fa-solid fa-eye" id="eyeIcon"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="login-options">
+                    <label class="remember-me">
+                        <input type="checkbox" id="rememberMe"> Remember me
+                    </label>
+                    <a href="#" class="forgot-link">Forgot Password?</a>
+                </div>
+
+                <button class="login-btn" id="loginBtn">
+                    <span id="btnText"><i class="fa-solid fa-right-to-bracket"></i> Login</span>
+                    <span id="btnLoader" style="display:none;"><i class="fa-solid fa-spinner fa-spin"></i> Verifying...</span>
+                </button>
+
+                <p id="errorMsg" class="error-msg" style="display:none;">
+                    <i class="fa-solid fa-circle-exclamation"></i> Invalid username or password.
+                </p>
+
+                <div class="back-home">
+                    <a href="../Home/Home.html"><i class="fa-solid fa-arrow-left"></i> Back to Home</a>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!--Footer-->
+    <footer class="footer">
+        <div class="footer-social">
+            <a href="https://www.linkedin.com/school/govt.-boys-arts-and-commerce-college-sagar/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="mailto:hodcomputerscience@dhsgsu.edu.in" target="_blank"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://www.youtube.com/@doctorharisinghgourvishwav6955" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            <a href="https://maps.app.goo.gl/Txf4RgW4UMuhKo9v7" target="_blank"><i class="fa-solid fa-location-dot"></i></a>
+        </div>
+        <hr>
+        <div class="footer-container">
+            <div class="footer-left">
+                <img src="../image/logo-new.png" alt="Logo">
+                <div>
+                    <h2>DEPARTMENT OF COMPUTER SCIENCE AND APPLICATION</h2>
+                    <p>DR. HARISINGH GOUR UNIVERSITY</p>
+                </div>
+            </div>
+            <div class="footer-right">
+                <p class="sanskrit-text"><i>असतो मा सद्गमय।</i></p>
+            </div>
+        </div>
+        <hr>
+        <div class="footer-bottom">
+            <div class="footer-address">
+                <p>Department of Computer Science and Application,<br>Dr. Hari Singh Gour University,<br>Sagar - 470003</p>
+            </div>
+            <div class="footer-contact">
+                <p>HoD: +91-9109871981<br>Tel: +91-07582-265572<br>Email: hodcomputerscience@dhsgsu.edu.in</p>
+            </div>
+        </div>
+        <p class="footer-copy">© 2026 All rights reserved | Department of Computer Science & Application</p>
+    </footer>
+
+    <script src="Login.js"></script>
+</body>
+</html>

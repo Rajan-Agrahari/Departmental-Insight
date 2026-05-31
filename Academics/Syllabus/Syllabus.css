@@ -1,0 +1,609 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 40px;
+    background-color: #f5f5f5;
+}
+
+.logo-left {
+    width: 100px;
+    height: 100px;
+    background-image: url("../../image/logo-new.png");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.logo-right {
+    width: 100px;
+    height: 100px;
+    background-image: url("../../image/gour.jpg");
+    background-size: contain;
+    background-repeat: no-repeat;
+}
+
+.header-text {
+    text-align: center;
+    font-size: 40px;
+}
+
+.header-text h2 {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.header-text p {
+    font-size: 14px;
+    color: gray;
+}
+
+.navbar {
+    background: #2c3e50;
+    padding: 0 20px;
+     position: relative;
+    z-index: 999;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-menu li {
+    position: relative;
+}
+.navbar,
+.nav-menu,
+.nav-menu li {
+    overflow: visible;
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 14px 16px;
+    display: block;
+    font-size: 20px;
+    transition: 0.3s;
+    font-family:sans-serif;
+}
+
+.nav-menu a:hover {
+    color: #f39c12;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #f5f5f5;
+    min-width: 220px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    border-radius: 4px;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+    z-index: 1000;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li {
+    border-bottom: 1px solid #ddd;
+}
+
+.dropdown-menu a {
+    color: black;
+    padding: 12px 15px;
+}
+
+.dropdown-menu li:hover {
+    background: #e0e0e0;
+}
+
+.submenu {
+    position: relative;
+}
+
+.submenu-menu {
+    display: none;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    background: #f5f5f5;
+    min-width: 200px;
+    list-style: none;
+    padding: 0;
+    box-shadow: 0 5px 12px rgba(0,0,0,0.2);
+}
+
+.submenu:hover .submenu-menu {
+    display: block;
+}
+
+.submenu > a {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+#Syllabus-show{
+    padding-left: 750px;
+    padding-top: 30px;
+    padding-bottom: 15px;
+    font-size: 45px;
+    color: #2c3e50;
+
+}
+
+.fa-book{
+    color: #b11313da;
+    padding-right: 10px;
+}
+.course-tabs {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.tab-btn {
+    padding: 10px 20px;
+    border: none;
+    background: #ddd;
+    margin: 0 5px;
+    cursor: pointer;
+    font-weight: 500;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.tab-btn.active {
+    background: #2c3e50;
+    color: white;
+}
+
+.tab-content {
+    display: none;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+
+.semester-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.syllabus-table {
+    width: 60%;
+    margin: 0 auto 40px auto;
+}
+
+.syllabus-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.syllabus-table th {
+    background-color: #d9df8f;
+    border: 1px solid #333;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.syllabus-table td {
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+.syllabus-table td:first-child {
+    text-align: center;
+    font-weight: 500;
+}
+
+.semester-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.syllabus-table {
+    width: 60%;
+    margin: 0 auto 40px auto;
+}
+
+.syllabus-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.syllabus-table th {
+    background-color: #d9df8f;
+    border: 1px solid #333;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.syllabus-table td {
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+.syllabus-table td:first-child {
+    text-align: center;
+    font-weight: 500;
+}
+
+.semester-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.syllabus-table {
+    width: 70%;
+    margin: 0 auto 40px auto;
+}
+
+.syllabus-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.syllabus-table th {
+    background-color: #d9df8f;
+    border: 1px solid #333;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.syllabus-table td {
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+.syllabus-table td:first-child {
+    text-align: center;
+    font-weight: 500;
+}
+
+.semester-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.syllabus-table {
+    width: 60%;
+    margin: 0 auto 40px auto;
+}
+
+.syllabus-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.syllabus-table th {
+    background-color: #d9df8f;
+    border: 1px solid #333;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.syllabus-table td {
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+.syllabus-table td:first-child {
+    text-align: center;
+    font-weight: 500;
+}
+
+.semester-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.syllabus-table {
+    width: 60%;
+    margin: 0 auto 40px auto;
+}
+
+.syllabus-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.syllabus-table th {
+    background-color: #d9df8f;
+    border: 1px solid #333;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.syllabus-table td {
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+.syllabus-table td:first-child {
+    text-align: center;
+    font-weight: 500;
+}
+
+.semester-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.syllabus-table {
+    width: 60%;
+    margin: 0 auto 40px auto;
+}
+
+.syllabus-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.syllabus-table th {
+    background-color: #d9df8f;
+    border: 1px solid #333;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.syllabus-table td {
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+.syllabus-table td:first-child {
+    text-align: center;
+    font-weight: 500;
+}
+
+.semester-title {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+    color:#2c3e50
+}
+
+.syllabus-table {
+    width: 60%;
+    margin: 0 auto 40px auto;
+}
+
+.syllabus-table table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.syllabus-table th {
+    background-color: #d9df8f;
+    border: 1px solid #333;
+    padding: 10px;
+    font-weight: bold;
+}
+
+.syllabus-table td {
+    border: 1px solid #333;
+    padding: 10px;
+}
+
+.syllabus-table td:first-child {
+    text-align: center;
+    font-weight: 500;
+}
+
+.syllabus-table table {
+    width: 100%;
+    border-collapse: collapse;
+    table-layout: fixed; 
+}
+
+.syllabus-table th:nth-child(1),
+.syllabus-table td:nth-child(1) {
+    width: 35%;
+}
+
+.syllabus-table th:nth-child(2),
+.syllabus-table td:nth-child(2) {
+    width: 65%;
+}
+
+.syllabus-table th,
+.syllabus-table td {
+    text-align: center;
+    vertical-align: middle;
+}
+
+
+.sub-tabs {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.sub-btn {
+    padding: 8px 18px;
+    margin: 5px;
+    border: none;
+    background: #ccc;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.sub-btn.active {
+    background: #2c3e50;
+    color: white;
+}
+
+.pg-content {
+    display: none;
+}
+
+.pg-content.active {
+    display: block;
+}
+
+.footer {
+    background: #2c3e50;
+    color: #f1f1f1;
+    padding: 40px 80px;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-social {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.footer-social a {
+    color: white;
+    text-decoration: none;}
+
+.footer-social i {
+    font-size: 20px;
+    margin: 0 12px;
+    padding: 10px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.footer-social a:hover i {
+    background: #ffcc00;
+    color: black;
+}
+
+.footer hr {
+    border: none;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    margin: 20px 0;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-left img {
+    width: 70px;
+}
+
+.footer-left h2 {
+    font-size: 25px;
+    margin-bottom: 5px;
+    font-weight: 600;
+    
+}
+
+.footer-left p {
+    font-size: 20px;
+    color: #c2bbbb;
+}
+
+.sanskrit-text {
+    font-size: 45px;
+    font-weight: 600;
+    color: #f5d6a0;
+    font-family: 'Noto Serif Devanagari', serif;
+    text-align: right;
+    min-width: 350px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+.footer-address p,
+.footer-contact p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: #ddd;
+}
+
+.footer-copy {
+    text-align: center;
+    margin-top: 25px;
+    font-size: 17px;
+    color: #ccc;
+}
+
+.remove-link{
+    font-size: 25px;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+.remove-link:hover{
+    color: #f39c12;
+}
+
+
+.download-btn {
+    text-decoration: none;   
+    color: white;
+    background: #afb2b4;
+    padding: 10px 18px;
+    border-radius: 6px;
+    font-size: 16px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.download-btn:hover {
+    background: #f89d01;
+}
+
+
+.nav-menu a.active {
+    color: #f39c12;   
+}
+
+.nav-menu a:hover {
+    color: #f39c12;   
+}
+
+
+
+
+
+
